@@ -2,27 +2,26 @@
 
 A tweak for jailbroken iPhones that adds ghost mode, deleted messages, call recording and unlimited accounts to Telegram.
 
-## What it does
+## Features
 
-| Switch | What happens | At first |
-|---|---|---|
-| Ghost Mode | Hides online, typing, read receipts, listened and viewed marks, and story views. Each has its own switch. | Off |
-| Keep Deleted Messages | Messages stay in the chat after they are deleted, and are listed in one place. | On |
-| Keep Disappearing Messages | Messages with a timer stay. | On |
-| Record Calls | Saves both sides of a call as an `.m4a` file. | Off |
-| Hide Raigram Lite | Keeps the tweak's own button and menu out of screenshots. | On |
-| Hide Telegram | Keeps all of Telegram out of screenshots. | Off |
-| Unlimited Accounts | Adds an account past Telegram's limit. | On |
+- **Ghost Mode**:
+  - Hide online, typing and read receipts.
+  - Hide story views, and listened or viewed marks.
+- **Messages**:
+  - Keep deleted messages, with a searchable list.
+  - Keep disappearing messages.
+- **Calls**:
+  - Record calls, then play or share them.
+- **Screenshots**:
+  - Hide the tweak, or all of Telegram.
+- **Accounts**:
+  - Add unlimited accounts.
 
-Open it with the button in Telegram's settings, or hold two fingers anywhere in Telegram.
-
-Messages and recordings stay on the iPhone. The tweak makes no connections of its own.
-
-In some countries you need the other person's permission to record a call.
+Open it from Telegram's settings, or hold two fingers anywhere in Telegram. Everything stays on your iPhone.
 
 ## Install
 
-Add `https://x6x3.github.io/repo/` to Sileo or Zebra, then install **Raigram Lite**. It needs iOS 14 or later. It replaces TeleUnlimt, which does only the accounts part.
+Add `https://x6x3.github.io/repo/` to Sileo or Zebra, then install **Raigram Lite**. It needs iOS 14 or later.
 
 | Package | Jailbreak |
 |---|---|
