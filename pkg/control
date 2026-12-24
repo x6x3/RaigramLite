@@ -1,0 +1,14 @@
+Package: com.x6x3.raigramlite
+Name: Raigram Lite
+Version: 1.0
+Architecture: ARC
+Maintainer: Ali Al-Sharif
+Author: Ali Al-Sharif
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 14.0)
+Conflicts: com.x6x3.teleunlimt
+Homepage: https://x6x3.github.io
+Icon: https://x6x3.github.io/repo/icons/raigramlite.png
+Depiction: https://x6x3.github.io/repo/raigramlite.html
+SileoDepiction: https://x6x3.github.io/repo/raigramlite.json
+Description: Ghost mode, deleted messages, call recording and unlimited accounts for Telegram
